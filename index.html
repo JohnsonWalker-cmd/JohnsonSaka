@@ -4,91 +4,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Johnson Saka - Creative Developer & Designer">
-    <title>Johnson Saka | Creative Developer</title>
+    <meta name="description" content="Johnson Saka — developer who builds things for the web.">
+    <title>Johnson Saka — Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body>
-    <div class="cursor-dot" data-cursor-dot></div>
-    <div class="cursor-outline" data-cursor-outline></div>
-
     <nav class="navbar">
-        <div class="container">
-            <a href="#" class="logo">JS<span class="dot">.</span></a>
+        <div class="container nav-inner">
+            <a href="#" class="logo">johnson saka</a>
             <div class="menu-toggle" id="mobile-menu">
-                <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
             </div>
             <ul class="nav-list">
-                <li><a href="#home" class="nav-link">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#projects" class="nav-link">Work</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#resume" class="nav-link">Resume</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-                <li><button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode"><i
-                            class="fa-solid fa-moon"></i></button></li>
+                <li><a href="#contact" class="nav-link">Say hi</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                </li>
             </ul>
         </div>
     </nav>
 
     <main>
+        <!-- Hero -->
         <section id="home" class="hero">
-            <div class="container hero-content">
-                <div class="hero-text">
-                    <span class="subtitle">Hello, I'm</span>
-                    <h1 class="title">Johnson Saka</h1>
-                    <h2 class="role">Creative Developer <span class="highlight">&</span> Designer</h2>
-                    <p class="description">I build accessible, pixel-perfect, and performant web experiences that push
-                        boundaries.</p>
-                    <div class="cta-group">
-                        <a href="#projects" class="btn btn-primary">View Work</a>
-                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
-                    </div>
-                </div>
-                <div class="hero-visual">
-                    <div class="glass-card">
-                        <i class="fa-solid fa-code icon"></i>
-                        <span>Clean Code</span>
-                    </div>
-                    <div class="glass-card card-2">
-                        <i class="fa-solid fa-wand-magic-sparkles icon"></i>
-                        <span>Modern Design</span>
-                    </div>
+            <div class="container">
+                <p class="hero-greeting">Hey there, I'm</p>
+                <h1 class="hero-name">Johnson <em>Saka</em></h1>
+                <p class="hero-bio">
+                    I'm a developer &amp; designer building things for the web.
+                    I care about <span class="wavy">clean code</span>, thoughtful design,
+                    and making sure everything actually <em>works</em> for real people.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">See my work ↓</a>
+                    <a href="#contact" class="btn btn-ghost">Get in touch</a>
                 </div>
             </div>
         </section>
 
+        <!-- About -->
         <section id="about" class="about">
             <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
-                    <div class="about-image">
-                        <div class="image-placeholder">
-                            <img src="profile.jpeg" alt="Johnson Saka">
-                        </div>
+                <div class="about-layout">
+                    <div class="about-photo">
+                        <img src="profile.jpeg" alt="Photo of Johnson Saka">
                     </div>
                     <div class="about-text">
-                        <p>I'm a passionate developer with a keen eye for design. I specialize in building modern web
-                            applications that are not only functional but also visually stunning. With a background in
-                            both design and engineering, I bridge the gap between aesthetics and technical feasibility.
+                        <h2>A bit about me</h2>
+                        <p>
+                            I'm a self-taught developer with a design eye. I got into web development
+                            because I wanted to build things that look good <em>and</em> work well — not
+                            just one or the other. I've spent the last couple of years learning, breaking
+                            things, and putting them back together (better, hopefully).
                         </p>
-                        <div class="stats">
-                            <div class="stat-item">
-                                <span class="stat-number">2+</span>
-                                <span class="stat-label">Years Experience</span>
+                        <p>
+                            When I'm not coding, you'll probably find me exploring new tools,
+                            tweaking side projects, or sketching out ideas that may or may not
+                            see the light of day.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-num">2+</span>
+                                <span class="stat-desc">years building<br>for the web</span>
                             </div>
-                            <div class="stat-item">
-                                <span class="stat-number">10+</span>
-                                <span class="stat-label">Projects Completed</span>
+                            <div class="stat">
+                                <span class="stat-num">10+</span>
+                                <span class="stat-desc">projects shipped<br>&amp; counting</span>
                             </div>
                         </div>
                     </div>
@@ -96,73 +90,85 @@
             </div>
         </section>
 
+        <!-- Projects -->
         <section id="projects" class="projects">
             <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="project-grid">
-                    <!-- Project Card 1 -->
-                    <article class="project-card">
-                        <div class="project-image">
+                <h2 class="section-heading">Selected work</h2>
+                <p class="section-sub">A few things I've built recently.</p>
+
+                <div class="project-list">
+                    <!-- Project 1 -->
+                    <article class="project">
+                        <div class="project-img">
                             <img src="Space-tourism.png" alt="Space Tourism Website">
-                            <div class="overlay"></div>
                         </div>
-                        <div class="project-info">
+                        <div class="project-details">
+                            <span class="project-number">01</span>
                             <h3>Space Tourism Website</h3>
-                            <p>A space tourism website showing some planets, some technologies and some notable
-                                personnels.</p>
-                            <div class="tags">
+                            <p>
+                                A multi-page space tourism site with crew info, planet destinations,
+                                and the tech behind the missions. Built with React &amp; Tailwind.
+                            </p>
+                            <div class="project-tags">
                                 <span>React</span>
                                 <span>TailwindCSS</span>
                             </div>
-                            <div class="project-links">
+                            <div class="project-actions">
                                 <a href="https://github.com/JohnsonWalker-cmd/space-tourism-website-main"
-                                    target="_blank" class="icon-link"><i class="fa-brands fa-github"></i></a>
+                                    target="_blank" rel="noopener">Code →</a>
                                 <a href="https://space-tourism-website-main-alpha.vercel.app" target="_blank"
-                                    class="icon-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    rel="noopener">Live site →</a>
                             </div>
                         </div>
                     </article>
-                    <!-- Project Card 2 -->
-                    <article class="project-card">
-                        <div class="project-image">
+
+                    <!-- Project 2 -->
+                    <article class="project reverse">
+                        <div class="project-img">
                             <img src="Finance-tracker.png" alt="Finance Tracker App">
-                            <div class="overlay"></div>
                         </div>
-                        <div class="project-info">
-                            <h3>Finance Tracker App</h3>
-                            <p>A simple tracker app that helps you to manage your expenses.</p>
-                            <div class="tags">
+                        <div class="project-details">
+                            <span class="project-number">02</span>
+                            <h3>Finance Tracker</h3>
+                            <p>
+                                A simple expense tracker that actually makes managing money less painful.
+                                React on the front, Python + FastAPI on the back.
+                            </p>
+                            <div class="project-tags">
                                 <span>React</span>
                                 <span>Python</span>
                                 <span>FastAPI</span>
                             </div>
-                            <div class="project-links">
+                            <div class="project-actions">
                                 <a href="https://github.com/JohnsonWalker-cmd/finance-tracker-frontend" target="_blank"
-                                    class="icon-link"><i class="fa-brands fa-github"></i></a>
+                                    rel="noopener">Code →</a>
                                 <a href="https://finance-tracker-frontend-jet.vercel.app" target="_blank"
-                                    class="icon-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    rel="noopener">Live site →</a>
                             </div>
                         </div>
                     </article>
-                    <!-- Project Card 3 -->
-                    <article class="project-card">
-                        <div class="project-image">
+
+                    <!-- Project 3 -->
+                    <article class="project">
+                        <div class="project-img">
                             <img src="Ecommerce.png" alt="Ecommerce Product Page">
-                            <div class="overlay"></div>
                         </div>
-                        <div class="project-info">
-                            <h3>Ecommerce Product Page</h3>
-                            <p>A section of an ecommerce page showing a single product, where you can add to cart and
-                                remove items.</p>
-                            <div class="tags">
+                        <div class="project-details">
+                            <span class="project-number">03</span>
+                            <h3>E-commerce Product Page</h3>
+                            <p>
+                                A product page with a working cart — add items, remove them,
+                                see the total update in real time. Clean TypeScript under the hood.
+                            </p>
+                            <div class="project-tags">
                                 <span>React</span>
                                 <span>TypeScript</span>
                             </div>
-                            <div class="project-links">
+                            <div class="project-actions">
                                 <a href="https://github.com/JohnsonWalker-cmd/E-commerce-product-page" target="_blank"
-                                    class="icon-link"><i class="fa-brands fa-github"></i></a>
+                                    rel="noopener">Code →</a>
                                 <a href="https://e-commerce-product-page-eta-seven.vercel.app" target="_blank"
-                                    class="icon-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    rel="noopener">Live site →</a>
                             </div>
                         </div>
                     </article>
@@ -170,80 +176,83 @@
             </div>
         </section>
 
+        <!-- Skills -->
         <section id="skills" class="skills">
             <div class="container">
-                <h2 class="section-title">Skills & Technologies</h2>
-                <div class="skills-wrapper">
-                    <div class="skill-category">
+                <h2 class="section-heading">What I work with</h2>
+                <div class="skills-grid">
+                    <div class="skill-group">
                         <h3>Frontend</h3>
-                        <div class="skill-list">
-                            <div class="skill-pill">HTML5</div>
-                            <div class="skill-pill">CSS3</div>
-                            <div class="skill-pill">JavaScript (ES6+)</div>
-                            <div class="skill-pill">React</div>
-                            <div class="skill-pill">TypeScript</div>
-                            <div class="skill-pill">Tailwind CSS</div>
-                        </div>
+                        <ul>
+                            <li>HTML &amp; CSS</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>React</li>
+                            <li>TypeScript</li>
+                            <li>Tailwind CSS</li>
+                        </ul>
                     </div>
-                    <div class="skill-category">
-                        <h3>Backend & Tools</h3>
-                        <div class="skill-list">
-                            <div class="skill-pill">Node.js</div>
-                            <div class="skill-pill">Python</div>
-                            <div class="skill-pill">Git</div>
-                            <div class="skill-pill">Figma</div>
-                            <div class="skill-pill">Docker</div>
-                        </div>
+                    <div class="skill-group">
+                        <h3>Backend &amp; Tools</h3>
+                        <ul>
+                            <li>Node.js</li>
+                            <li>Python</li>
+                            <li>Git &amp; GitHub</li>
+                            <li>Figma</li>
+                            <li>Docker</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Resume -->
         <section id="resume" class="resume">
-            <div class="container">
-                <h2 class="section-title">Resume</h2>
-                <div class="resume-content" style="text-align: center;">
-                    <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.1rem;">
-                        Interested in learning more about my experience? Download my resume below.
-                    </p>
-                    <a href="resume.pdf" download class="btn btn-primary">
-                        <i class="fa-solid fa-download" style="margin-right: 0.5rem;"></i> Download Resume
-                    </a>
-                </div>
+            <div class="container resume-inner">
+                <h2>Want the full picture?</h2>
+                <p>Grab a copy of my resume for the details.</p>
+                <a href="resume.pdf" download class="btn btn-primary">
+                    <i class="fa-solid fa-download"></i> Download resume
+                </a>
             </div>
         </section>
 
+        <!-- Contact -->
         <section id="contact" class="contact">
             <div class="container">
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="contact-wrapper">
+                <h2 class="section-heading">Say hello</h2>
+                <p class="section-sub">
+                    Got a project idea, a question, or just want to chat? I'd love to hear from you.
+                </p>
+                <div class="contact-layout">
                     <form class="contact-form">
-                        <div class="form-group">
-                            <input type="text" id="name" required placeholder=" ">
+                        <div class="form-field">
                             <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
                         </div>
-                        <div class="form-group">
-                            <input type="email" id="email" required placeholder=" ">
+                        <div class="form-field">
                             <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
                         </div>
-                        <div class="form-group">
-                            <textarea id="message" required placeholder=" "></textarea>
+                        <div class="form-field">
                             <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <button type="submit" class="btn btn-primary">Send it →</button>
                     </form>
-                    <div class="contact-info">
-                        <p>Feel free to reach out for collaborations or just a friendly hello.</p>
-                        <a href="mailto:johnsonsaka121@gmail.com" class="contact-link">johnsonsaka121@gmail.com</a>
+                    <div class="contact-aside">
+                        <p class="contact-email">
+                            Or just email me at<br>
+                            <a href="mailto:johnsonsaka121@gmail.com">johnsonsaka121@gmail.com</a>
+                        </p>
                         <div class="social-links">
-                            <a href="https://x.com/walkerthecutev" target="_blank"><i
-                                    class="fa-brands fa-twitter"></i></a>
-                            <a href="https://www.linkedin.com/in/johnson-saka/" target="_blank"><i
-                                    class="fa-brands fa-linkedin"></i></a>
-                            <a href="https://github.com/JohnsonWalker-cmd" target="_blank"><i
-                                    class="fa-brands fa-github"></i></a>
-                            <a href="https://www.instagram.com/saka.johnson/" target="_blank"><i
-                                    class="fa-brands fa-instagram"></i></a>
+                            <a href="https://x.com/walkerthecutev" target="_blank" rel="noopener"
+                                aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="https://www.linkedin.com/in/johnson-saka/" target="_blank" rel="noopener"
+                                aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="https://github.com/JohnsonWalker-cmd" target="_blank" rel="noopener"
+                                aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.instagram.com/saka.johnson/" target="_blank" rel="noopener"
+                                aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                         </div>
                     </div>
                 </div>
@@ -253,7 +262,7 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Johnson Saka. All rights reserved.</p>
+            <p>Built by Johnson Saka · 2025</p>
         </div>
     </footer>
 
