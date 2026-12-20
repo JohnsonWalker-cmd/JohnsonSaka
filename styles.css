@@ -4,6 +4,12 @@
    ========================================================== */
 
 :root {
+  --radius-lg: 12px;
+  --radius-md: 10px;
+  --radius-sm: 8px;
+}
+
+:root {
     --bg: #faf8f5;
     --bg-alt: #f0ece6;
     --text: #1a1a1a;
@@ -302,7 +308,7 @@ section {
     width: 100%;
     height: 380px;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: var(--radius-lg);
     filter: grayscale(15%);
     transition: filter 0.4s;
 }
@@ -386,7 +392,7 @@ section {
     width: 100%;
     height: 320px;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: var(--radius-md);
     border: 1px solid var(--border);
     transition: transform 0.4s var(--ease);
 }
@@ -494,7 +500,7 @@ section {
     text-align: center;
     padding: 4rem 2rem;
     border: 1.5px dashed var(--border);
-    border-radius: 12px;
+    border-radius: var(--radius-lg);
 }
 
 .resume-inner h2 {
@@ -536,7 +542,7 @@ section {
     padding: 0.75rem 1rem;
     background: var(--bg-alt);
     border: 1.5px solid var(--border);
-    border-radius: 8px;
+    border-radius: var(--radius-sm);
     color: var(--text);
     font-family: var(--font-sans);
     font-size: 0.95rem;
@@ -592,7 +598,7 @@ section {
     font-size: 1.15rem;
     color: var(--text-muted);
     border: 1.5px solid var(--border);
-    border-radius: 8px;
+    border-radius: var(--radius-sm);
     transition: all 0.25s var(--ease);
 }
 
@@ -735,7 +741,7 @@ section {
 
     .about-photo img {
         height: 260px;
-        border-radius: 10px;
+        border-radius: var(--radius-md);
     }
 
     .about-text h2 {
